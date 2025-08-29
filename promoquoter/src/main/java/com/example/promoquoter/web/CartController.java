@@ -30,6 +30,7 @@ class CartController {
         this.idempotencyService = idempotencyService;
         this.productRepository = productRepository;
     }
+   
     
     @PostMapping("/quote")
     public CartResponse quoteCart(@Valid @RequestBody CartRequest request) {
@@ -129,3 +130,4 @@ class CartController {
         return response;
     }
 }
+
