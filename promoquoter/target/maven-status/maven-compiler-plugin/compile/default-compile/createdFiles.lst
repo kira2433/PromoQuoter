@@ -11,6 +11,7 @@ com/example/promoquoter/domain/CartItem.class
 com/example/promoquoter/domain/Order.class
 com/example/promoquoter/domain/OrderItem.class
 com/example/promoquoter/PromoQuoterApplication.class
+com/example/promoquoter/config/DataInitializer.class
 com/example/promoquoter/domain/Cart.class
 com/example/promoquoter/repository/ProductRepository.class
 com/example/promoquoter/service/IdempotencyService.class

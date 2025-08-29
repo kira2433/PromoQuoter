@@ -1,6 +1,7 @@
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/web/dto/CartRequest.java
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/domain/Cart.java
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/repository/ProductRepository.java
+/home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/config/DataInitializer.java
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/config/AppConfig.java
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/web/PromotionController.java
 /home/kirubel/Developer/ashewa/odoo16/PromoQuoter/PromoQuoter/promoquoter/src/main/java/com/example/promoquoter/web/dto/ProductRequest.java
